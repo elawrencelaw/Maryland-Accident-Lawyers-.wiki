@@ -10,8 +10,7 @@
 
 <p>If you don’t consent to a breathalyzer test, law enforcement will have no way to prove you are intoxicated, right? Wrong. Officers can rely on erratic driving and physical symptoms alone for a DUI arrest. Considering a breathalyzer test can lead to an arrest and a 120-day license suspension, it is generally in a driver’s best interest to comply with the test when requested.</p>
 
-<div class="wp-block-image">
-<figure class="aligncenter size-large is-resized"><img loading="lazy" src="[https://theworldwideads.com/news/wp-content/uploads/2022/07/Best-Female-Lawyer-1024x1024.png](view-source:https://theworldwideads.com/news/wp-content/uploads/2022/07/Best-Female-Lawyer-1024x1024.png)" alt="" class="wp-image-2112" width="443" height="443" srcset="https://theworldwideads.com/news/wp-content/uploads/2022/07/Best-Female-Lawyer-1024x1024.png 1024w, https://theworldwideads.com/news/wp-content/uploads/2022/07/Best-Female-Lawyer-300x300.png 300w, https://theworldwideads.com/news/wp-content/uploads/2022/07/Best-Female-Lawyer-150x150.png 150w, https://theworldwideads.com/news/wp-content/uploads/2022/07/Best-Female-Lawyer-768x768.png 768w, https://theworldwideads.com/news/wp-content/uploads/2022/07/Best-Female-Lawyer.png 1080w" sizes="(max-width: 443px) 100vw, 443px" /></figure></div>
+![Best Female Lawyer](https://theworldwideads.com/news/wp-content/uploads/2022/07/Best-Female-Lawyer.png)
 
 <h3>A DUI is Just a Hefty Traffic Charge</h3>
 
